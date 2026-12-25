@@ -1,0 +1,50 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "lecturetrace",
+  "displayName": "Video to Notes & Lecture Notes · LectureTrace",
+  "version": "0.1.0",
+  "description": "Video to notes & lecture notes: turn a course, recorded lecture, YouTube or Bilibili video into study notes with the slides shown at that moment. Video summary, transcript and course notes link back to the second; ask the whole course.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use LectureTrace in the current workspace",
+    "Run LectureTrace on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/lecturetrace.html",
+  "repository": "https://github.com/gifts1912/video-to-notes-lecture-notes-course-summary-lecturetrace",
+  "license": "UNLICENSED",
+  "keywords": [
+    "video to notes",
+    "lecture notes",
+    "video summary",
+    "course notes",
+    "video notes",
+    "study notes",
+    "youtube summary",
+    "lecture transcript",
+    "youtube notes",
+    "slides from video",
+    "notes",
+    "网课笔记",
+    "视频转讲义",
+    "视频转笔记",
+    "视频总结",
+    "视频转文字",
+    "课程笔记",
+    "听课笔记",
+    "b站视频总结",
+    "网课",
+    "录播课",
+    "慕课",
+    "讲义",
+    "学习笔记",
+    "考研",
+    "bilibili",
+    "mcp",
+    "lecturetrace"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.zhiyuanv/lecturetrace",
+  "title": "Video to Notes & Lecture Notes · LectureTrace",
+  "description": "Turn a course or recorded lecture into notes with slides, jump back to the video, ask the course.",
+  "version": "0.1.0",
+  "websiteUrl": "https://zhiyuanv.com/lecturetrace.html",
+  "icons": [
+    {
+      "src": "https://www.zhiyuanv.com/assets/icons/lecturetrace.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/gifts1912/video-to-notes-lecture-notes-course-summary-lecturetrace",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "video-to-notes-lecture-notes-course-summary-lecturetrace-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}

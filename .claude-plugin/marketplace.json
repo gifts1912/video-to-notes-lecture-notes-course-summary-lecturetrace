@@ -1,0 +1,54 @@
+{
+  "name": "lecturetrace-marketplace",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "plugins": [
+    {
+      "name": "lecturetrace",
+      "source": "./packages/claude-plugin",
+      "description": "Lecture notes from video: turn a course or recorded lecture into notes with the slides, linked back to the video, and answer questions about it.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Zhiyuan Vision",
+        "email": "contact@zhiyuanv.com",
+        "url": "https://zhiyuanv.com"
+      },
+      "license": "SEE LICENSE IN LICENSE.md",
+      "category": "education",
+      "homepage": "https://zhiyuanv.com/lecturetrace.html",
+      "repository": "https://github.com/gifts1912/video-to-notes-lecture-notes-course-summary-lecturetrace",
+      "keywords": [
+        "video to notes",
+        "lecture notes",
+        "video summary",
+        "course notes",
+        "video notes",
+        "study notes",
+        "youtube summary",
+        "lecture transcript",
+        "youtube notes",
+        "slides from video",
+        "notes",
+        "网课笔记",
+        "视频转讲义",
+        "视频转笔记",
+        "视频总结",
+        "视频转文字",
+        "课程笔记",
+        "听课笔记",
+        "B站视频总结",
+        "网课",
+        "录播课",
+        "慕课",
+        "讲义",
+        "学习笔记",
+        "考研",
+        "bilibili",
+        "lecturetrace"
+      ]
+    }
+  ],
+  "version": "0.1.0"
+}

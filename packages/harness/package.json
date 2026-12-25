@@ -1,0 +1,81 @@
+{
+  "name": "dsh-video-to-notes-lecture-notes-course-summary-lecturetrace",
+  "version": "0.1.0",
+  "description": "Video to notes & lecture notes: turn a course, recorded lecture, YouTube or Bilibili video into study notes with the slides shown at that moment. Video summary, transcript and course notes link back to the second; ask the whole course.",
+  "homepage": "https://zhiyuanv.com/lecturetrace.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/video-to-notes-lecture-notes-course-summary-lecturetrace.git",
+    "directory": "packages/harness"
+  },
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "video to notes",
+    "lecture notes",
+    "video summary",
+    "course notes",
+    "video notes",
+    "study notes",
+    "youtube summary",
+    "lecture transcript",
+    "youtube notes",
+    "slides from video",
+    "notes",
+    "网课笔记",
+    "视频转讲义",
+    "视频转笔记",
+    "视频总结",
+    "视频转文字",
+    "课程笔记",
+    "听课笔记",
+    "B站视频总结",
+    "网课",
+    "录播课",
+    "慕课",
+    "讲义",
+    "学习笔记",
+    "考研",
+    "bilibili",
+    "mcp",
+    "lecturetrace"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "bin",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}

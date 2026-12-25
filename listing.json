@@ -1,0 +1,93 @@
+{
+  "name": "lecturetrace",
+  "displayName": "Video to Notes & Lecture Notes · LectureTrace",
+  "displayNameShort": "Video to Notes · LectureTrace",
+  "displayNameZh": "网课笔记与视频转讲义 · LectureTrace",
+  "displayNameMiniZh": "网课·LectureTrace",
+  "description": "Video to notes & lecture notes: turn a course, recorded lecture, YouTube or Bilibili video into study notes with the slides shown at that moment. Video summary, transcript and course notes link back to the second; ask the whole course.",
+  "descriptionZh": "网课笔记与视频转讲义：把网课、录播课、慕课和YouTube课程的视频转笔记，配当时的PPT截图。B站视频总结、视频转文字、课程笔记逐段跳回原视频，可对整门课提问；考研复习、整理听课笔记和学习笔记时用，语音在本机识别。",
+  "capabilities": [
+    "Turn a course link, a video file or a folder of recordings into notes in chapters",
+    "Put the slide, board or chart that was on screen next to the point it explains",
+    "Jump from any paragraph to the second the teacher says it",
+    "Ask about the whole course and get answers with lesson and time",
+    "Recognize speech on your computer when a video has no subtitles"
+  ],
+  "capabilitiesZh": [
+    "给一个课程链接、视频文件或录播文件夹，得到按章节排好的讲义",
+    "讲到哪里就配上当时屏幕上的PPT、板书或图表",
+    "每一段都能跳回老师讲这句话的那一秒",
+    "对着整门课提问，答案标出第几讲第几分钟",
+    "视频没有字幕时，在本机识别语音"
+  ],
+  "keywords": [
+    "video to notes",
+    "lecture notes",
+    "video summary",
+    "course notes",
+    "video notes",
+    "study notes",
+    "youtube summary",
+    "lecture transcript",
+    "youtube notes",
+    "slides from video",
+    "notes",
+    "网课笔记",
+    "视频转讲义",
+    "视频转笔记",
+    "视频总结",
+    "视频转文字",
+    "课程笔记",
+    "听课笔记",
+    "B站视频总结",
+    "网课",
+    "录播课",
+    "慕课",
+    "讲义",
+    "学习笔记",
+    "考研",
+    "bilibili",
+    "mcp",
+    "lecturetrace"
+  ],
+  "coreTerms": [
+    "video to notes",
+    "lecture notes",
+    "notes"
+  ],
+  "githubTopics": [
+    "video-to-notes",
+    "lecture-notes",
+    "video-summary",
+    "course-notes",
+    "video-notes",
+    "study-notes",
+    "youtube-summary",
+    "bilibili",
+    "youtube",
+    "lecture",
+    "transcript",
+    "slides",
+    "online-course",
+    "mooc",
+    "speech-to-text",
+    "notes",
+    "mcp-server",
+    "deepseek-harness",
+    "dsh-plugin",
+    "lecturetrace"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/lecturetrace.html",
+  "repository": "https://github.com/gifts1912/video-to-notes-lecture-notes-course-summary-lecturetrace",
+  "category": "education",
+  "packageNames": {
+    "harness": "dsh-video-to-notes-lecture-notes-course-summary-lecturetrace",
+    "mcp": "video-to-notes-lecture-notes-course-summary-lecturetrace-mcp"
+  },
+  "githubDescription": "DeepSeek Harness, VS Code and Cursor plugin: video to notes & lecture notes. Turn a course, recorded lecture, YouTube or Bilibili video into notes with slides, jump back to the video, ask the course. 网课笔记与视频转讲义：网课、录播课、B站视频转笔记，视频总结、视频转文字，配PPT截图，逐段跳回原视频，可对整门课提问。"
+}

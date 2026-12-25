@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "gifts1912"
+  ],
+  "name": "video-to-notes-lecture-notes-course-summary-lecturetrace-mcp",
+  "description": "Video to notes & lecture notes: turn a course, recorded lecture, YouTube or Bilibili video into study notes with the slides shown at that moment. Video summary, transcript and course notes link back to the second; ask the whole course."
+}
