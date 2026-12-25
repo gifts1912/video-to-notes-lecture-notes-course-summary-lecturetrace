@@ -1,7 +1,7 @@
 {
   "name": "lecturetrace",
   "displayName": "Lecture Notes from Video · LectureTrace",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Lecture notes from video: turn a course or recorded lecture into notes with the slides, linked back to the video, and answer questions about it.",
   "author": {
     "name": "Zhiyuan Vision",

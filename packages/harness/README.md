@@ -2,6 +2,8 @@
 
 Video to notes & lecture notes: turn a course, recorded lecture, YouTube or Bilibili video into study notes with the slides shown at that moment. Video summary, transcript and course notes link back to the second; ask the whole course.
 
+To open it without a file, click “+” in the right sidebar and pick the **LectureTrace** card.
+
 ## What it does
 
 - **A course becomes notes you can study from.** Paste a public course link, or choose a video or a folder of recordings, and select the lessons. The notes come in chapters, with the slide, board or chart that was on screen next to the point it explains, and formulas set as formulas.

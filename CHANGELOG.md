@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.2 (2026-12-25)
+
+- DeepSeek Harness: the "+" page in the right sidebar now has a card for this plugin that says what it does; a click opens the plugin.
+- DeepSeek Harness: when a session moves into a Git worktree, the plugin follows it there.
+- DeepSeek Harness: introductions from several Yunfan plugins now share one card that leaves by itself and shows in at most two starts, instead of a strip per plugin.
+- Pro purchases made on the website can be synced into the plugin with one click, and members are counted correctly.
+
 ## 0.1.1
 
 - One lesson is free with everything included: notes, playback from any paragraph, and questions. A lesson that fails does not count and can be redone.
