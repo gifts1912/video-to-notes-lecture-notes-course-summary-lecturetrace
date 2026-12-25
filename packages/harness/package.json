@@ -1,6 +1,6 @@
 {
   "name": "dsh-video-to-notes-lecture-notes-course-summary-lecturetrace",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Video to notes & lecture notes: turn a course, recorded lecture, YouTube or Bilibili video into study notes with the slides shown at that moment. Video summary, transcript and course notes link back to the second; ask the whole course.",
   "homepage": "https://zhiyuanv.com/lecturetrace.html",
   "repository": {

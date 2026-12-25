@@ -15,4 +15,4 @@ Video to notes & lecture notes: turn a course, recorded lecture, YouTube or Bili
 }
 ```
 
-Node.js 24 or newer is required. The server runs on this computer. The first run downloads the programs it needs: 8 MB, 38 MB more for links, and 252 MB when speech has to be recognized. No account or key is needed for one full use.
+Node.js 24 or newer is required. The server runs on this computer. The first run downloads the programs it needs: 8 MB, 38 MB more for links, and 252 MB when speech has to be recognized. No account or key is needed for the first lesson.
