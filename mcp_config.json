@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "video-to-notes-lecture-notes-course-summary-lecturetrace-mcp@0.1.2",
+        "video-to-notes-lecture-notes-course-summary-lecturetrace-mcp@0.1.4",
         "mcp"
       ]
     }

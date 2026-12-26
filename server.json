@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/lecturetrace",
   "title": "Video to Notes & Lecture Notes · LectureTrace",
   "description": "Turn a course or recorded lecture into notes with slides, jump back to the video, ask the course.",
-  "version": "0.1.2",
+  "version": "0.1.4",
   "websiteUrl": "https://zhiyuanv.com/lecturetrace.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "video-to-notes-lecture-notes-course-summary-lecturetrace-mcp",
-      "version": "0.1.2",
+      "version": "0.1.4",
       "transport": {
         "type": "stdio"
       },
