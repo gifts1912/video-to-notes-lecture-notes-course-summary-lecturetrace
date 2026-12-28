@@ -10,13 +10,13 @@ dsh plugin --profile web add dsh-video-to-notes-lecture-notes-course-summary-lec
 
 For the DeepSeek Harness desktop app, use `--profile desktop`. Then click “See an example” in the hint at the bottom right.
 
-## What it does
+## Features
 
 - **A course becomes notes you can study from.** Paste a public course link, or choose a video or a folder of recordings, and select the lessons. The notes come in chapters, with the slide, board or chart that was on screen next to the point it explains, and formulas set as formulas.
 - **Every paragraph goes back to the video.** Click the time in front of it and the video plays from the second the teacher says it.
 - **Ask the whole course.** Answers use only this course and give lesson and time. If the course does not cover something, it says so.
 
-## How to use it
+## Example
 
 1. In DeepSeek Harness, click “See an example” in the hint at the bottom right, or open a video and click “Lecture notes” above the preview.
 2. Paste a link, or choose a folder or video, select lessons and click “Make notes”.
@@ -51,13 +51,13 @@ https://zhiyuanv.com/lecturetrace.html
 
 网课笔记与视频转讲义：把网课、录播课、慕课和YouTube课程的视频转笔记，配当时的PPT截图。B站视频总结、视频转文字、课程笔记逐段跳回原视频，可对整门课提问；考研复习、整理听课笔记和学习笔记时用，语音在本机识别。
 
-## 能做什么
+## 功能
 
 - **一门课变成一份能直接复习的讲义**：粘贴公开课程的链接，或选一个视频、一个录播文件夹，勾选要整理的几讲。讲义按章节排好，讲到哪里就配上当时屏幕上的 PPT、板书或图表，公式排成公式。
 - **每一段都能跳回原视频**：点段落前的时间，视频从老师讲这句话的那一秒开始放。
 - **对着整门课提问**：只根据这门课的内容回答，标出第几讲第几分钟，点一下就能听原话；课里没讲的会直说。
 
-## 怎么用
+## 示例
 
 1. 在 DeepSeek Harness 里点右下角提示的“看示例讲义”，或打开一个视频后点预览上方的“整理讲义”。
 2. 粘贴课程链接，或点“选文件夹”“选视频”，勾选几讲，点“整理成讲义”。

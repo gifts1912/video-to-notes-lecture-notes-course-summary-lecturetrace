@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.6 (2026-12-28)
+
+- 课程问答可以查分集标题，未整理讲次只提供目录信息。
+- 修复 Harness 侧栏中重新整理、清空问答记录和移除课程无法确认的问题，重做后立即显示新讲义。
+- 原文搜索同时查找同期讲义和术语建议，保留原始转写。新转写的末句时间限制在视频时长内。
+
 ## 0.1.5 (2026-12-28)
 
 - Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.
