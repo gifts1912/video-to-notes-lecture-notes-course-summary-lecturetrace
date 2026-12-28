@@ -2,6 +2,8 @@
 
 Video to notes & lecture notes: turn a course, recorded lecture, YouTube or Bilibili video into study notes with the slides shown at that moment. Video summary, transcript and course notes link back to the second; ask the whole course.
 
+![Search for a term and replay the lecture](https://www.zhiyuanv.com/gifs/demo-lecturetrace-en.gif)
+
 ## Install
 
 ```sh
@@ -14,7 +16,7 @@ For the DeepSeek Harness desktop app, use `--profile desktop`. Then click “See
 
 - **A course becomes notes you can study from.** Paste a public course link, or choose a video or a folder of recordings, and select the lessons. The notes come in chapters, with the slide, board or chart that was on screen next to the point it explains, and formulas set as formulas.
 - **Every paragraph goes back to the video.** Click the time in front of it and the video plays from the second the teacher says it.
-- **Ask the whole course.** Answers use only this course and give lesson and time. If the course does not cover something, it says so.
+- **Ask the whole course.** Find lessons by title across the course. Answers about processed lessons link back to the video, while unprocessed lessons are marked as title only.
 
 ## Example
 
@@ -51,11 +53,13 @@ https://zhiyuanv.com/lecturetrace.html
 
 网课笔记与视频转讲义：把网课、录播课、慕课和YouTube课程的视频转笔记，配当时的PPT截图。B站视频总结、视频转文字、课程笔记逐段跳回原视频，可对整门课提问；考研复习、整理听课笔记和学习笔记时用，语音在本机识别。
 
+![搜索术语，按时间回看讲解](https://www.zhiyuanv.com/gifs/demo-lecturetrace-zh.gif)
+
 ## 功能
 
 - **一门课变成一份能直接复习的讲义**：粘贴公开课程的链接，或选一个视频、一个录播文件夹，勾选要整理的几讲。讲义按章节排好，讲到哪里就配上当时屏幕上的 PPT、板书或图表，公式排成公式。
 - **每一段都能跳回原视频**：点段落前的时间，视频从老师讲这句话的那一秒开始放。
-- **对着整门课提问**：只根据这门课的内容回答，标出第几讲第几分钟，点一下就能听原话；课里没讲的会直说。
+- **对着整门课提问**：可以按标题查找全部分集。已整理的内容能按时间回放，未整理的分集会标明只有标题。
 
 ## 示例
 
