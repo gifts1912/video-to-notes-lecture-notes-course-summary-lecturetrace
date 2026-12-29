@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8 (2026-12-29)
+
+- Upgrade bilingual ASO display name, search keywords, real-UI documentation, and DeepSeek Harness integration metadata.
+
 ## 0.1.7 (2026-12-29)
 
 - 修复有效字幕合并后被误判为缺失的问题，支持带字节序标记的 UTF-16 字幕。优先字幕损坏时会尝试其他字幕文件。
