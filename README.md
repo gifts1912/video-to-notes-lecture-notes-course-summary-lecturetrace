@@ -6,7 +6,7 @@ Video to notes & lecture notes: turn a course, recorded lecture, YouTube or Bili
 
 ## Install
 
-```sh
+```bash
 dsh plugin --profile web add dsh-video-to-notes-lecture-notes-course-summary-lecturetrace
 ```
 
@@ -22,7 +22,11 @@ For the DeepSeek Harness desktop app, use `--profile desktop`. Then click “See
 
 1. In DeepSeek Harness, click “See an example” in the hint at the bottom right, or open a video and click “Lecture notes” above the preview.
 2. Paste a link, or choose a folder or video, select lessons and click “Make notes”.
-3. Or say in the chat: “Turn this course into lecture notes: <link or folder>”.
+3. Or say in the chat: “Turn this course into lecture notes: <link or folder>”, or inspect local CLI commands:
+
+```bash
+npx -y video-to-notes-lecture-notes-course-summary-lecturetrace-mcp@latest --help
+```
 
 The model you are signed in with writes the notes. Videos without subtitles are transcribed on your computer (Chinese, Cantonese, English, Japanese, Korean); the first time this downloads about 250 MB. Links need another 46 MB.
 
