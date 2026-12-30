@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.10 - 2026-12-30
+
+- Fall back to automatic subtitles, skip empty downloads and cancel retry waits. The domestic annual price is ¥49.9.
+
 ## 0.1.8 (2026-12-29)
 
 - Upgrade bilingual ASO display name, search keywords, real-UI documentation, and DeepSeek Harness integration metadata.
