@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.17 — 2026-12-31
+
+从 DeepSeek Harness 左侧栏直接打开 LectureTrace，在主区域使用，点“返回对话”即可回到会话。原来的右侧栏入口继续保留。
+
+Open LectureTrace from the DeepSeek Harness left sidebar and return to chat from the main panel. The right sidebar remains available.
+
 ## 0.1.16 — 2026-12-31
 
 - 安装或首次打开时可一次选择是否参与改进计划。帮助改进协议采用统一模板，按实际请求统计模型版本和正文、校对、摘要的推理强度。内容相关失败、降级或反馈可附已确认公开的视频链接。隐私设置可退出、查看和删除个案。
