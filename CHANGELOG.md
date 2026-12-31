@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.16 — 2026-12-31
+
+- 安装或首次打开时可一次选择是否参与改进计划。帮助改进协议采用统一模板，按实际请求统计模型版本和正文、校对、摘要的推理强度。内容相关失败、降级或反馈可附已确认公开的视频链接。隐私设置可退出、查看和删除个案。
+- Opt in once at setup. The shared disclosure covers standard model variants and requested reasoning effort for notes, review and summary. Content failures, fallbacks or feedback may include verified public video links. Inspect and delete cases or leave in Privacy.
+
 ## 0.1.15 — 2026-12-31
 
 - 优先读取视频内可提取的文字字幕。字幕不完整时尝试用语音识别补齐缺失片段，字幕不可用时自动转写。

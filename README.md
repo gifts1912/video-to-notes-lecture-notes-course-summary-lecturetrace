@@ -42,7 +42,7 @@ There the agent you are using writes the notes, and LectureTrace prepares the tr
 
 ## Good to know
 
-- Optional improvements are off by default. Joining shares counts and timing ranges for future lessons, kept for 30 calendar days. Only feedback you choose to send can include diagnostic details and, for relevant content problems, a verified public video link. Review it before sending. Leave or delete a submission within 7 days in Privacy. Local error logs stay on this computer. Contact Beijing Zhiyuan Vision Technology Co., Ltd. at contact@zhiyuanv.com.
+- Opt in once during installation or first panel setup. Off by default. Basic usage includes feature counts, random installation ID, locale and plan. The service records the latest IP address. Diagnostics exclude the installation ID. Joining automatically shares usage, quality, host and OS versions, allowlisted model IDs, per-stage requested reasoning effort and sanitized failure statistics for 30 calendar days. Content failures, fallbacks or feedback may include verified public YouTube or Bilibili links and relevant diagnostics. Links identify videos even after tracking parameters are removed. Reports last 7 days. Inspect or delete reports and leave in Privacy. For product improvement only. No media, transcripts, notes, paths, accounts, keys or custom model names. Contact Beijing Zhiyuan Vision Technology Co., Ltd. at contact@zhiyuanv.com.
 - 64-bit Mac, Windows and Linux. MP4, MKV, MOV, FLV, AVI, WebM and more, up to 6 hours per video.
 - Only public videos that open without signing in. For other courses use your own video file. The plugin does not offer video downloads; temporary files from a link are deleted when the notes are done.
 - Video and speech stay on your computer. The transcript and pictures go to the model you are using. Notes are stored on your computer.
@@ -76,7 +76,7 @@ https://zhiyuanv.com/lecturetrace.html
 
 ## 说明
 
-- 改进计划默认关闭。同意后从下一次整理起上报统计，保留 30 个自然日。只有你主动发送反馈时才会附上必要诊断，部分内容问题会附已确认公开的视频链接，发送前可查看。可在隐私设置退出，或在 7 天内删除已发反馈。本机故障日志留在本机。接收方为北京智元视界科技有限公司，联系邮箱为 contact@zhiyuanv.com。
+- 安装或首次打开工作台时可一次选择是否参与改进计划。默认关闭。参与后基础使用统计含功能次数、随机安装标识、语言和订阅状态，服务端记录最近的 IP 地址。诊断不附安装标识。同意后自动上传使用与质量统计、系统和宿主版本、标准模型名（含 Pro、Flash 等版本）、各步骤请求的推理强度及脱敏故障数据，保留 30 个自然日。遇到内容相关失败、降级或反馈时，可附已确认公开的 B 站或 YouTube 链接与必要诊断。链接去除跟踪参数后仍可识别视频。个案和反馈保留 7 天，可在隐私设置查看、删除或退出。仅用于产品优化，不上传音视频、字幕正文、讲义、文件路径、账号、密钥或自定义模型名。接收方为北京智元视界科技有限公司，联系邮箱为 contact@zhiyuanv.com。
 - 支持 Mac、Windows 和 Linux 的 64 位系统；视频格式支持 MP4、MKV、MOV、FLV、AVI、WebM 等，单个视频最长 6 小时。
 - 只处理不登录就能看的公开视频。要登录或付费的课，请用你自己手上的视频文件。插件不提供视频下载，读取链接时的临时文件整理完就删。
 - 视频和语音识别都在本机；字幕文字和截图会发给你正在用的模型。讲义存在本机。
