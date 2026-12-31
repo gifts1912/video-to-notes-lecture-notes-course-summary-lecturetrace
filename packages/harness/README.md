@@ -20,6 +20,7 @@ The model you are signed in with writes the notes. Videos without subtitles are 
 
 ## Good to know
 
+- Optional improvements are off by default. Joining shares counts and timing ranges for future lessons, kept for 30 calendar days. Only feedback you choose to send can include diagnostic details and, for relevant content problems, a verified public video link. Review it before sending. Leave or delete a submission within 7 days in Privacy. Local error logs stay on this computer. Contact Beijing Zhiyuan Vision Technology Co., Ltd. at contact@zhiyuanv.com.
 - 64-bit Mac, Windows and Linux. MP4, MKV, MOV, FLV, AVI, WebM and more, up to 6 hours per video.
 - Only public videos that open without signing in. For other courses use your own video file. The plugin does not offer video downloads; temporary files from a link are deleted when the notes are done.
 - Video and speech stay on your computer. The transcript and pictures go to the model you are using. Notes are stored on your computer.

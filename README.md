@@ -42,6 +42,7 @@ There the agent you are using writes the notes, and LectureTrace prepares the tr
 
 ## Good to know
 
+- Optional improvements are off by default. Joining shares counts and timing ranges for future lessons, kept for 30 calendar days. Only feedback you choose to send can include diagnostic details and, for relevant content problems, a verified public video link. Review it before sending. Leave or delete a submission within 7 days in Privacy. Local error logs stay on this computer. Contact Beijing Zhiyuan Vision Technology Co., Ltd. at contact@zhiyuanv.com.
 - 64-bit Mac, Windows and Linux. MP4, MKV, MOV, FLV, AVI, WebM and more, up to 6 hours per video.
 - Only public videos that open without signing in. For other courses use your own video file. The plugin does not offer video downloads; temporary files from a link are deleted when the notes are done.
 - Video and speech stay on your computer. The transcript and pictures go to the model you are using. Notes are stored on your computer.
@@ -75,6 +76,7 @@ https://zhiyuanv.com/lecturetrace.html
 
 ## 说明
 
+- 改进计划默认关闭。同意后从下一次整理起上报统计，保留 30 个自然日。只有你主动发送反馈时才会附上必要诊断，部分内容问题会附已确认公开的视频链接，发送前可查看。可在隐私设置退出，或在 7 天内删除已发反馈。本机故障日志留在本机。接收方为北京智元视界科技有限公司，联系邮箱为 contact@zhiyuanv.com。
 - 支持 Mac、Windows 和 Linux 的 64 位系统；视频格式支持 MP4、MKV、MOV、FLV、AVI、WebM 等，单个视频最长 6 小时。
 - 只处理不登录就能看的公开视频。要登录或付费的课，请用你自己手上的视频文件。插件不提供视频下载，读取链接时的临时文件整理完就删。
 - 视频和语音识别都在本机；字幕文字和截图会发给你正在用的模型。讲义存在本机。

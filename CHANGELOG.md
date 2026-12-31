@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.15 — 2026-12-31
+
+- 优先读取视频内可提取的文字字幕。字幕不完整时尝试用语音识别补齐缺失片段，字幕不可用时自动转写。
+- 截图失败时保留文字讲义。中断后可继续处理，单讲失败可单独重试，缺失内容有明确提示。
+- 改进术语、数字和公式的呈现。可预览诊断报告、管理反馈授权并删除已提交的报告。
+
+- Use embedded text subtitles when available. Transcribe missing intervals or fall back to speech recognition when captions are unusable.
+- Keep text notes when screenshots fail. Resume interrupted work, retry individual lessons and see which sections are missing.
+- Improve terminology, numbers and formulas in notes. Preview diagnostic reports, manage feedback consent and delete submitted reports.
+
 ## 0.1.12 — 2026-12-30
 
 改进推荐反馈统计，区分卡片展示位置与实际可见时长，并遵循推荐偏好设置。
